@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project Architecture
+
+- Keep all AI health consultation and audio transcription calls inside server-only modules (`src/lib/consultation.server.ts` invoked via `src/lib/consultation.functions.ts`) with deterministic multilingual emergency detection (`src/lib/emergency-detection.ts`) running before every AI call so life-threatening symptoms are never delayed.
